@@ -1,0 +1,117 @@
+1. What is python?
+python is a high-level, interpreter langaugae it have easy syntax and easy to read.
+
+2. Tell me the areas where python is being used?
+python is used in the data science, ai machine learning, web development or many fields.
+
+3. What is high level and low-level language?
+firstlty we, discuss about high level language , it means language that is close to the humans that is easyely understand by humans and that have simple syntax . exmaple-python,java.
+low level language means that is mostly compute by the computer it is mostly work as a machine code like assembly language , machine language.
+
+4. What is interpreted and compiled language?
+Interpreted Language: A language whose code is executed through an interpreter or runtime environment.
+
+Example: Python.
+
+Compiled Language: A language whose source code is translated into another form, often machine code, before execution.
+
+Examples: C and C++ (in their common compilation workflows).
+
+5. What is statically typed and dynamically typed language?
+statically typed means datatype is checked during the run time but in dyanmically typed language type of variable is determined at runtime .
+
+6. What is weekly typed and strongly typed language?
+Strongly Typed Language: Generally does not automatically allow incompatible data types to be used together without a valid conversion.
+Weakly Typed Language: Allows more implicit type conversions in certain operations.
+
+7. What is .PYC file (Byte code) when it is created?
+A .pyc file is a Python Compiled file that contains bytecode generated from Python source code.
+
+Bytecode is an intermediate representation of Python code that the Python Virtual Machine can execute.
+
+8. What is PVM?
+PVM stands for Python Virtual Machine.
+
+It is the component of CPython that executes Python bytecode.
+
+In simple words, PVM acts as an execution engine that reads bytecode instructions and performs the required operations
+9. How Python internally works?
+Python internally works through multiple steps.
+
+Let's understand the complete process.
+Step 1: Python Source Code
+
+hello.py
+
+
+Step 2: Compilation
+
+Source code → Bytecode
+
+
+Step 3: Python Bytecode
+
+Intermediate instructions
+
+
+Step 4: PVM
+
+Executes bytecode
+
+
+Step 5: Output
+
+Program execution result
+
+
+Example:
+print("Hello World")
+
+
+
+Execution process:
+1. You write Python code in a .py file.
+2. CPython compiles the source code into bytecode.
+3. The bytecode is passed to the Python Virtual Machine.
+4. PVM executes the instructions.
+5. You get the output.
+Important: This describes the usual CPython execution model. Other Python implementations can work differently.
+10. What is PEP 8?
+PEP stands for Python Enhancement Proposal.
+
+PEP 8 is the official Python style guide that explains how to write clean, readable, and consistent Python code
+11. What is PIP what is the use of PIP?
+PIP is the standard package installer used to install and manage Python packages.
+
+In simple words, PIP helps you install external libraries in Python.
+
+For example, if you want to work with data analysis, you can install Pandas using PIP.
+12. What is variable ?
+A variable is a name that refers to an object or value stored in memory.
+13. What are variable naming rules?
+Variable naming rules are guidelines that you must follow when creating variable names in Python.
+
+Important rules:
+1. A variable name must start with a letter or underscore (_).
+2. A variable name cannot start with a number.
+3. Spaces are not allowed.
+4. Special characters such as @, $, % are not allowed.
+5. Python keywords cannot be used as variable names.
+6. Variable names are case-sensitive.
+7. Underscores are allowed.
+14. What is datatype and name of datatypes.
+datatype is define the type of category of data that an object represent.
+there are main type of datatype:
+1.list
+2.tuple
+3.dictonary
+4.set
+5.string
+6.float
+7.integer
+15. What is keyword in Python?
+Keywords are reserved words in Python that have predefined meanings and special purposes in the programming language.
+
+You cannot use keywords as variable names, function names, or class names.
+
+example-if,else,else-if,for,while,break tec
